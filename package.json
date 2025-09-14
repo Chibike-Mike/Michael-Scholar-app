@@ -5,18 +5,21 @@
   "keywords": [],
   "main": "src/index.tsx",
   "dependencies": {
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "^18.2.0",            <-- Changed to React 18.2.0
+    "react-dom": "^18.2.0",       <-- Changed to React 18.2.0
     "react-scripts": "^5.0.0",
     "mathjs": "14.6.0",
     "@google/generative-ai": "0.24.1",
     "firebase": "12.2.1"
   },
   "devDependencies": {
-    "@types/react": "19.0.0",
-    "@types/react-dom": "19.0.0",
+    "@types/react": "^18.2.0",     <-- Changed to React 18.2.0 types
+    "@types/react-dom": "^18.2.0", <-- Changed to React 18.2.0 types
     "loader-utils": "3.2.1",
-    "typescript": "5.7.2"
+    "typescript": "5.7.2",
+    "ajv": "8.12.0",             <-- Added this line
+    "ajv-keywords": "3.5.2",     <-- Added this line
+    "schema-utils": "3.3.0"      <-- Added this line
   },
   "scripts": {
     "start": "react-scripts start",
